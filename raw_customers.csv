@@ -1,0 +1,17 @@
+customer_id,full_name,email,city,country,signup_date
+101,  rahul sharma  ,RAHUL.SHARMA@GMAIL.COM, kolkata ,india,2026-01-12
+102,PRIYA DAS,priya.das@yahoo.com,Mumbai,India,2026-01-15
+103,ananya sen,,new delhi,IND,2026-01-18
+104,rohit verma,rohit.vermagmail.com,  bengaluru  ,  India ,2026-01-20
+104,rohit verma,rohit.vermagmail.com,  bengaluru  ,  India ,2026-01-20
+105,  Sneha Roy,sneha.roy@outlook.com,KOLKATA,india,2026-02-02
+106,Amit Kumar,amit.k@gmail.com,,USA,2026-02-05
+107,neha gupta  ,NEHA.G@GMAIL.COM,mumbai,United States,2026-02-09
+108,Vikram Singh,vikram.s@company.in,New Delhi,usa,2026-02-14
+109,  pooja chatterjee,pooja.c@gmail.com,  kolkata,IND,2026-02-19
+110,Arjun Nair,arjun.nair@gmail.com,Chennai,India,2026-02-23
+111,kavita joshi,kavita_joshi@yahoo.com,BENGALURU,U.S.A.,2026-03-01
+112,Suresh Menon,,Pune,india,2026-03-04
+113,  meera nair  ,MEERA.NAIR@GMAIL.COM,chennai,  USA  ,2026-03-08
+114,Debashis Ghosh,debashis.g@gmail.com,Kolkata,India,2026-03-11
+115,Riya Mukherjee,riya.m@outlook.com, mumbai ,IND,2026-03-15
